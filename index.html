@@ -169,4 +169,12 @@ el.style.left=r.left+r.width/2+'px';el.style.top=r.top-60+'px';document.body.app
 requestAnimationFrame(()=>requestAnimationFrame(()=>Object.assign(el.style,{left:innerWidth/2+'px',top:innerHeight-120+'px',opacity:.2,transform:'scale(.4)'})));
 setTimeout(()=>el.remove(),750)},true);
 })();
-</script></html>
+</script><style>
+body{font-size:16px}h1{font-size:clamp(2rem,5vw,3rem);padding:8px 16px 24px}
+header{padding:24px}main{padding:16px clamp(16px,3vw,32px)}h2{margin:16px 0 8px}label{margin:16px 0 8px}
+input,select,textarea{padding:16px}button,#c button{padding:8px 16px;min-height:48px}
+#c,#g{gap:8px}#c{padding:8px 0}.p{padding:16px 8px}.p button{margin:8px 0 0}
+nav a{padding:16px 8px}#bar{padding:16px}section{padding:16px 8px 24px}
+.p button,main>button,#f button:not([type]){background:#e5b84a;border-color:#e5b84a;color:#05150d}
+#o button{min-height:40px;padding:0}
+</style></html>
